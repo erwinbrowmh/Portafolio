@@ -1,0 +1,58 @@
+# Jekyll Configuration for GitHub Pages
+title: "Erwin Brow Martínez Herrera | Portafolio"
+description: "Portafolio profesional de Erwin Brow Martínez Herrera, Ingeniero en Sistemas Computacionales"
+
+# GitHub Pages compatible settings
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# Exclude problematic files and directories from build
+exclude:
+  # Exclude Bootstrap documentation that causes Liquid syntax errors
+  - lib/bootstrap-4.0.0/docs/
+  - lib/bootstrap-4.0.0/_plugins/
+  - lib/bootstrap-4.0.0/_includes/
+  - lib/bootstrap-4.0.0/_data/
+  - lib/bootstrap-4.0.0/_layouts/
+  - lib/bootstrap-4.0.0/build/
+  - lib/bootstrap-4.0.0/js/tests/
+  # Exclude other library documentation
+  - lib/Chart.js-4.5.1/Chart.js-4.5.1/docs/
+  - lib/PHPMailer-master/PHPMailer-master/
+  - lib/TCPDF-main/TCPDF-main/
+  # Exclude common development files
+  - .git/
+  - .gitignore
+  - .gitattributes
+  - README.md
+  - node_modules/
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - composer.json
+
+# Include only necessary files
+include:
+  - assets/
+  - lib/bootstrap-4.0.0/dist/
+  - lib/DataTables/
+  - lib/Chart.js-4.5.1/Chart.js-4.5.1/dist/
+
+# Base URL configuration (adjust if deploying to a subdirectory)
+baseurl: ""
+url: "https://erwinbrowmh.github.io"
+
+# GitHub Pages compatible plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# Theme (using GitHub Pages compatible theme)
+# theme: jekyll-theme-primer
+
+# Build settings
+incremental: true
+safe: true
