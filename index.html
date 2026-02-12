@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erwin Brow Martínez Herrera | Ingeniero en Sistemas Computacionales</title>
+    <meta name="description" content="Portafolio profesional de Erwin Brow Martínez Herrera, Ingeniero en Sistemas Computacionales. Especialista en desarrollo Fullstack y Gestión de TI.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 4 CSS (Local) -->
+    <link rel="stylesheet" href="lib/bootstrap-4.0.0/dist/css/bootstrap.min.css">
+    
+    <!-- DataTables CSS (Local) -->
+    <link rel="stylesheet" href="lib/DataTables/datatables.min.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- System Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">EBMH</div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <div class="loader-status">INITIALIZING SYSTEM...</div>
+            <div class="loader-logs">
+                <span class="log-line">> Loading Three.js Engine...</span>
+                <span class="log-line">> Initializing GSAP Core...</span>
+                <span class="log-line">> Mounting Portfolio Modules...</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Three.js Background Canvas -->
+    <canvas id="canvas-3d"></canvas>
+
+    <!-- Background Glows (Fallback/Overlay) -->
+    <div class="bg-glow" style="top: 10%; right: -10%;"></div>
+    <div class="bg-glow" style="bottom: 10%; left: -10%; background: radial-gradient(circle, rgba(58, 123, 213, 0.15), transparent 70%);"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+        <div class="container">
+            <a class="navbar-brand font-weight-bold" href="#">
+                <span class="text-gradient">EBMH</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Perfil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="horizontal-container">
+        <div class="horizontal-wrapper">
+            <!-- Hero Section -->
+            <section id="home" class="horizontal-section">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-7 hero-content" data-aos="fade-right">
+                            <h1 class="display-3 font-weight-bold text-white mb-2">Erwin Brow</h1>
+                            <h1 class="display-4 font-weight-bold mb-4"><span class="text-gradient">Martínez Herrera</span></h1>
+                            <h2 class="h4 text-muted mb-4">Ingeniero en Sistemas Computacionales</h2>
+                            <p class="lead text-light mb-5 opacity-75">Subcoordinador de Sistemas y TI en <strong>CRI Congresos y Convenciones</strong>. Especialista en desarrollo Fullstack y modernización de sistemas críticos.</p>
+                            <div class="hero-btns">
+                                <a href="assets/CV/CV_ErwinBrowMartinezHerrera.pdf" class="btn btn-modern btn-primary-modern mr-3" target="_blank">Descargar CV</a>
+                                <a href="#projects" class="btn btn-modern btn-outline-modern">Ver Proyectos</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 text-center" data-aos="zoom-in">
+                            <div class="hero-image-wrapper">
+                                <div class="hero-blob"></div>
+                                <img src="assets/img/foto_perfil.jpeg" alt="Erwin Brow Martínez Herrera" class="profile-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="horizontal-section">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6" data-aos="fade-up">
+                            <h2 class="section-title" data-text="PERFIL">Perfil Personal</h2>
+                            <div class="glass-card p-5">
+                                <p class="mb-4">Ingeniero en Sistemas Computacionales con experiencia en desarrollo fullstack, arquitectura de software y mantenimiento de sistemas. Especializado en la modernización de aplicaciones legacy, optimización de rendimiento y desarrollo de soluciones escalables.</p>
+                                <p class="mb-4">Sólida formación en buenas prácticas de código, seguridad informática y experiencia de usuario.</p>
+                                <div class="languages-box mt-4">
+                                    <h4 class="h6 text-primary mb-3">IDIOMAS</h4>
+                                    <div class="d-flex flex-wrap">
+                                        <span class="skill-tag">Español (Nativo)</span>
+                                        <span class="skill-tag">Inglés (Intermedio A2)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 mt-5 mt-lg-0" data-aos="fade-up" data-aos-delay="200">
+                            <div class="row">
+                                <div class="col-6 mb-4">
+                                    <div class="glass-card p-4 text-center">
+                                        <i class="fas fa-code fa-2x text-primary mb-3"></i>
+                                        <h3 class="h2 font-weight-bold mb-0">5+</h3>
+                                        <p class="text-muted mb-0">Tecnologías</p>
+                                    </div>
+                                </div>
+                                <div class="col-6 mb-4">
+                                    <div class="glass-card p-4 text-center">
+                                        <i class="fas fa-project-diagram fa-2x text-primary mb-3"></i>
+                                        <h3 class="h2 font-weight-bold mb-0">10+</h3>
+                                        <p class="text-muted mb-0">Proyectos</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="glass-card p-4 text-center">
+                                        <i class="fas fa-shield-alt fa-2x text-primary mb-3"></i>
+                                        <h3 class="h2 font-weight-bold mb-0">3+</h3>
+                                        <p class="text-muted mb-0">Certificaciones</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="glass-card p-4 text-center">
+                                        <i class="fas fa-graduation-cap fa-2x text-primary mb-3"></i>
+                                        <h3 class="h2 font-weight-bold mb-0">2025</h3>
+                                        <p class="text-muted mb-0">Graduación</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Terminal Section -->
+            <section id="terminal" class="horizontal-section">
+                <div class="container">
+                    <div class="terminal-window glass-card" data-aos="zoom-in">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="terminal-title">erwin@ebmh-dev: ~</div>
+                        </div>
+                        <div class="terminal-body" id="terminal-body">
+                            <!-- Dynamic content will be injected here -->
+                            <div class="terminal-line"><span class="prompt">erwin@ebmh-dev:~$</span> <span class="cursor-blink">_</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="horizontal-section">
+                <div class="container">
+                    <h2 class="section-title text-center" data-text="SKILLS">Habilidades Técnicas</h2>
+                    <div class="row">
+                        <div class="col-lg-6 mb-5" data-aos="fade-right">
+                            <div class="glass-card p-4 h-100">
+                                <canvas id="skillsChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="col-lg-6" data-aos="fade-left">
+                            <div class="glass-card p-5 h-100">
+                                <h3 class="h4 mb-4">Stack Tecnológico</h3>
+                                <div class="mb-4">
+                                    <h4 class="h6 text-primary mb-3">DESARROLLO WEB</h4>
+                                    <div class="d-flex flex-wrap">
+                                        <span class="skill-tag">Angular 17</span>
+                                        <span class="skill-tag">React</span>
+                                        <span class="skill-tag">Vue</span>
+                                        <span class="skill-tag">Node.js</span>
+                                        <span class="skill-tag">TypeScript</span>
+                                        <span class="skill-tag">HTML5/CSS3</span>
+                                    </div>
+                                </div>
+                                <div class="mb-4">
+                                    <h4 class="h6 text-primary mb-3">PROGRAMACIÓN</h4>
+                                    <div class="d-flex flex-wrap">
+                                        <span class="skill-tag">Java</span>
+                                        <span class="skill-tag">C++</span>
+                                        <span class="skill-tag">C#</span>
+                                        <span class="skill-tag">PHP</span>
+                                        <span class="skill-tag">Python</span>
+                                        <span class="skill-tag">Spring</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="h6 text-primary mb-3">INFRAESTRUCTURA & CLOUD</h4>
+                                    <div class="d-flex flex-wrap">
+                                        <span class="skill-tag">MySQL</span>
+                                        <span class="skill-tag">OracleDB</span>
+                                        <span class="skill-tag">Azure</span>
+                                        <span class="skill-tag">Google Cloud</span>
+                                        <span class="skill-tag">Git</span>
+                                        <span class="skill-tag">Ciberseguridad</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="horizontal-section">
+                <div class="container">
+                    <h2 class="section-title text-center" data-text="PROYECTOS">Proyectos Destacados</h2>
+                    <div class="row">
+                        <div class="col-md-4 mb-4" data-aos="fade-up">
+                            <div class="project-card glass-card" data-toggle="modal" data-target="#projectModal" 
+                                 data-name="Migración CICEENLINEA" 
+                                 data-desc="Migración completa de una plataforma empresarial de Angular 5 a Angular 17. Se implementaron optimizaciones de carga perezosa (lazy loading), reducción de tamaño de bundles en un 40% y una arquitectura modular más escalable."
+                                 data-tags="Angular 17,TypeScript,JavaEE,Optimization">
+                                <div class="project-img-container">
+                                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="CICEENLINEA">
+                                    <div class="project-overlay">
+                                        <span class="badge badge-primary">Angular 17</span>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h4>Migración CICEENLINEA</h4>
+                                        <span class="badge badge-warning" style="font-size: 0.7rem;"><i class="fas fa-lock mr-1"></i> PRIVADO</span>
+                                    </div>
+                                    <p class="text-muted small">Migración de Angular 5 a 17, optimizando bundles y lazy loading. Mejora del 35% en rendimiento. <br><strong>* Propiedad intelectual de CICE S.A. de C.V.</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="project-card glass-card" data-toggle="modal" data-target="#projectModal"
+                                 data-name="Sistema POS e Inventario"
+                                 data-desc="Desarrollo de un sistema de punto de venta robusto con control de inventarios en tiempo real, generación de reportes PDF, gestión de múltiples sucursales y autenticación segura basada en roles."
+                                 data-tags="Node.js,MySQL,Express,JWT">
+                                <div class="project-img-container">
+                                    <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="POS System">
+                                    <div class="project-overlay">
+                                        <span class="badge badge-primary">Node.js / MySQL</span>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <h4>Sistema POS e Inventario</h4>
+                                    <p class="text-muted small">Sistema integral con escaneo de productos, reportes y gestión de roles. Seguridad con JWT.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="project-card glass-card" data-toggle="modal" data-target="#projectModal"
+                                 data-name="Simulador Máquina de Turing"
+                                 data-desc="Un simulador educativo que permite visualizar el funcionamiento de una Máquina de Turing multicinta. Incluye editor de reglas, ejecución paso a paso y visualización dinámica de la cinta."
+                                 data-tags="Java,C#,Algorithms,Education">
+                                <div class="project-img-container">
+                                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Turing Machine">
+                                    <div class="project-overlay">
+                                        <span class="badge badge-primary">Java / C#</span>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <h4>Simulador Máquina de Turing</h4>
+                                    <p class="text-muted small">Simulador visual multicinta con retroalimentación paso a paso para fines educativos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="horizontal-section">
+                <div class="container">
+                    <h2 class="section-title text-center" data-text="HISTORIAL">Experiencia & Formación</h2>
+                    <div class="row">
+                        <div class="col-lg-8 mx-auto">
+                            <div class="glass-card p-5" data-aos="fade-up">
+                                <div class="experience-item">
+                                    <h4 class="h5 text-primary">2025 - Actualidad</h4>
+                                    <h3 class="h4 font-weight-bold">Subcoordinador de Sistemas y TI</h3>
+                                    <p class="text-muted">CRI Congresos y Convenciones</p>
+                                    <p class="small">Gestión de infraestructura tecnológica para eventos a gran escala, coordinación de equipos técnicos y seguridad informática.</p>
+                                </div>
+                                <div class="experience-item">
+                                    <h4 class="h5 text-primary">2025 (Feb - Jul)</h4>
+                                    <h3 class="h4 font-weight-bold">Residencias Profesionales (Fullstack)</h3>
+                                    <p class="text-muted">CICE S.A. DE C.V.</p>
+                                    <p class="small">Migración de sistemas legacy a Angular 17 y JavaEE. Optimización de rendimiento y desarrollo de módulos críticos durante el periodo de prácticas profesionales.</p>
+                                </div>
+                                <div class="experience-item">
+                                    <h4 class="h5 text-primary">2024 - 2025</h4>
+                                    <h3 class="h4 font-weight-bold">Técnico en Mantenimiento y Soporte</h3>
+                                    <p class="text-muted">Notaría Pública No. 27, Veracruz</p>
+                                    <p class="small">Mantenimiento preventivo/correctivo y soporte técnico directo a personal corporativo.</p>
+                                </div>
+                                <div class="experience-item">
+                                    <h4 class="h5 text-primary">2020 - 2025</h4>
+                                    <h3 class="h4 font-weight-bold">Ingeniería en Sistemas Computacionales</h3>
+                                    <p class="text-muted">Instituto Tecnológico de Veracruz</p>
+                                    <p class="small">Formación profesional con enfoque en desarrollo de software y arquitectura de sistemas.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QR & Contact Section -->
+            <section id="contact" class="horizontal-section">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                            <h2 class="section-title" data-text="CONTACTO">Conectemos</h2>
+                            <div class="glass-card p-5 text-center">
+                                <div class="qr-container mb-4">
+                                    <img src="qr.php?data=https://www.linkedin.com/in/erwin-brow-martinez-herrera" alt="LinkedIn QR" class="img-fluid rounded shadow" style="max-width: 200px;">
+                                </div>
+                                <h4 class="h5 mb-3">Escanea mi LinkedIn</h4>
+                                <div class="contact-info text-left mt-5">
+                                    <p><i class="fas fa-phone text-primary mr-3"></i> 2293247073</p>
+                                    <p><i class="fas fa-envelope text-primary mr-3"></i> erwinbrowmh@gmail.com</p>
+                                    <p><i class="fas fa-map-marker-alt text-primary mr-3"></i> Veracruz, México</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-7" data-aos="fade-left">
+                            <div class="glass-card p-5">
+                                <h3 class="h4 mb-5">Envíame un mensaje</h3>
+                                <form id="contactForm">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control form-control-modern" placeholder="Nombre completo" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="email" class="form-control form-control-modern" placeholder="Correo electrónico" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <textarea class="form-control form-control-modern" rows="5" placeholder="Tu mensaje..." required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-modern btn-primary-modern w-100">Enviar Mensaje</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal -->
+    <div class="modal fade glass-modal" id="projectModal" tabindex="-1" role="dialog" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content glass-card">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-gradient" id="modalTitle">Detalles del Proyecto</h5>
+                    <button type="button" class="close text-white" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img src="" id="modalImg" class="img-fluid rounded mb-4 shadow" alt="Project Image">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 id="modalName" class="h4 mb-3"></h3>
+                            <p id="modalDesc" class="text-muted"></p>
+                            <div id="modalTags" class="d-flex flex-wrap mt-4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="container text-center">
+            <div class="social-links mb-5">
+                <a href="https://github.com/ErwinMartinezH" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/erwin-brow-martinez-herrera" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="text-muted small">&copy; 2025 Erwin Brow Martínez Herrera. Diseñado con pasión por la tecnología.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="lib/bootstrap-4.0.0/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
